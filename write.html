@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Writing Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:pink;
+            padding: 20px;
+        }
+        #writingArea {
+            width: 100%;
+            height: 400px;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            resize: vertical;
+            background-color:coral;
+        }
+        #saveButton {
+            margin-top: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>📝 My Writing Page</h1>
+    
+    <textarea id="writingArea" placeholder="Start writing here..."></textarea>
+    <br>
+    <button id="saveButton">💾 Save to Computer</button>
+
+    <script>
+        const writingArea = document.getElementById('writingArea');
+        const saveButton = document.getElementById('saveButton');
+
+        saveButton.addEventListener('click', () => {
+            const text = writingArea.value;
+
+            if (!text) {
+                alert("You can't save an empty document!");
+                return;
+            }
+
+            // Create a Blob with the text
+            const blob = new Blob([text], { type: 'text/plain' });
+
+            // Create a temporary download link
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'my-writing.txt'; // Default filename
+
+            // Trigger download
+            link.click();
+
+            // Clean up
+            URL.revokeObjectURL(link.href);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+body{
+    background-color: pink;
+}
+h1{
+    text-align: center;
+    color:blueviolet;
+    font-family: 'Poppins', sans-serif;
+}
+h2{
+    color:purple;
+}
+button {
+    margin: 0 20px 20px;
+    background: linear-gradient(135deg, aquamarine, #5fffe0);
+    gap: 20px;
+    border: none;
+    border-radius: 15px;
+    width: 180px;
+    height: 70px;
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: #222;
+    font-weight: bold;
+    transition: 0.25s ease;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3), 0 0 20px rgba(127,255,212,0.5);
+}
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(127,255,212,0.9);
+}
+#activity{
+    color:blue;
+}

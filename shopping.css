@@ -1,0 +1,37 @@
+body{
+    background-color: pink;
+}
+#title2{
+    text-align: center;
+    color:blueviolet;
+    
+}
+#Motivation{
+    font-family: 'Cause', sans-serif;
+    color:rgb(223, 17, 161);
+}
+#homecontainer {
+    display: flex;
+    gap: 120px;   /* More space between buttons */
+    justify-content: center;
+    margin-top: 80px;
+}
+button {
+    margin: 0 20px 20px;
+    background: rgb(89, 167, 89);
+    gap: 20px;
+    border: none;
+    border-radius: 15px;
+    width: 100px;
+    height: 50px;
+    font-size: 1.0rem;
+    cursor: pointer;
+    color: #222;
+    font-weight: bold;
+    transition: 0.25s ease;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3), 0 0 20px rgba(127,255,212,0.5);
+}
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(127,255,212,0.9);
+}
